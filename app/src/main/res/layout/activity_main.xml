@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="24dp"
+            android:elevation="8dp"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/icon"
+                android:layout_marginBottom="24dp" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Username"
+                android:drawablePadding="12dp"
+                android:background="@drawable/rectangle"
+                android:padding="16dp"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:textColorHint="#AAAAAA"
+                android:layout_marginBottom="16dp"
+                android:inputType="text" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:drawablePadding="12dp"
+                android:background="@drawable/rectangle"
+                android:padding="16dp"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:textColorHint="#AAAAAA"
+                android:layout_marginBottom="20dp"
+                android:inputType="textPassword" />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="LOGIN"
+                android:id="@+id/loginBTN"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:background="@drawable/btn_gradient"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Don’t have an account? Register"
+                android:textSize="15sp"
+                android:textColor="#BB86FC"
+                android:clickable="true"
+                android:id="@+id/registerBTN"
+                android:focusable="true" />
+
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
